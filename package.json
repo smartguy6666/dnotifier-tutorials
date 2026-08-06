@@ -1,0 +1,18 @@
+{
+  "name": "dnotifier-tutorials",
+  "version": "1.0.0",
+  "description": "Public repo for tutorials of how to build agentic applications using dnotifier",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {
+    "@dnotifier-realtime/dnotifier": "^1.1.20",
+    "express": "^5.1.0"
+  }
+}
